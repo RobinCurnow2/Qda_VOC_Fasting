@@ -246,14 +246,3 @@ All dependencies are managed via conda. See `environment.yml`.
 | `numpy` / `pandas` | Numerical computation and data handling |
 | `scipy` | Signal processing and statistical tests |
 | `matplotlib` | Plotting |
-
----
-
-## Citation
-
-If you use this pipeline in published work, please cite the relevant
-instrument and software:
-
-- Waters QDa Performance Mass Detector
-- Flowing Atmospheric-Pressure Afterglow (SICRIT) ion source
-- pyOpenMS: Röst et al., *Nature Methods* 2016, doi:10.1038/nmeth.3959
