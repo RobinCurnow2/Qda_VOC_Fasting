@@ -1,0 +1,65 @@
+# =============================================================================
+# Breath MS Analysis — .gitignore
+# =============================================================================
+
+# ── Raw instrument data ───────────────────────────────────────────────────────
+# mzML files are large (~5 MB each) and are the raw instrument output.
+# Store them externally (e.g. institutional data repository, network drive)
+# and document their location in README.md.
+*.raw
+*.RAW
+
+# ── Generated outputs (reproducible from scripts) ─────────────────────────────
+# These are all produced by running the numbered scripts in order.
+# Commit the scripts and metadata; re-generate outputs locally.
+files_deconvolved_and_integrated_pyopenms/
+files_processed_pyopenms/
+files_processed_samples/
+individual_breath_plots*/
+results_pca*/
+results_timeseries/
+results_comparison/
+results_eic/
+results_tic/
+*.png
+*.pdf
+
+# Exception: keep the final metadata CSV — it contains manual overrides
+# and breath event annotations that are not trivially reproducible.
+breath_events_with_metadata.csv
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Conda / virtual environments ──────────────────────────────────────────────
+# The environment is defined in environment.yml — don't commit the env itself.
+env/
+venv/
+.venv/
+conda-env/
+
+# ── OS / editor artefacts ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Large intermediate data files ─────────────────────────────────────────────
+*.csv.gz
+*.hdf5
+*.h5

@@ -1,0 +1,22 @@
+name: pyopenms_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+
+  # Data handling
+  - numpy
+  - pandas
+
+  # Signal processing & statistics
+  - scipy
+
+  # Plotting
+  - matplotlib
+
+  # Mass spectrometry
+  - pyopenms          # mzML feature detection (MTD, EPD)
+  - pip:
+    - pymzml          # mzML reading / TIC extraction (conda-forge build less stable)
